@@ -1,0 +1,7 @@
+{
+  "id": "piti",
+  "title": "PITI — Mortgage Payment Components",
+  "domain": "mortgage",
+  "tags": ["mortgage", "piti", "payment", "principal", "interest"],
+  "content": "A typical mortgage payment consists of:\n\nP – Principal\nI – Interest\nT – Property Taxes\nI – Insurance\n\nThis structure is commonly referred to as PITI."
+}

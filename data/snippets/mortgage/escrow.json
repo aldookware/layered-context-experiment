@@ -1,0 +1,7 @@
+{
+  "id": "escrow",
+  "title": "Escrow Accounts",
+  "domain": "mortgage",
+  "tags": ["mortgage", "escrow", "taxes", "insurance"],
+  "content": "An escrow account is used by lenders to collect funds for property taxes and homeowner's insurance.\n\nThese payments are included as part of the borrower's monthly mortgage payment."
+}

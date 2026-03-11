@@ -1,0 +1,7 @@
+{
+  "id": "payment_timing",
+  "title": "Mortgage Payment Timing",
+  "domain": "mortgage",
+  "tags": ["mortgage", "payment", "due-date", "late-fee"],
+  "content": "Mortgage payments are generally due on the first of the month.\n\nMany lenders allow a grace period of approximately 15 days before a late fee is assessed."
+}

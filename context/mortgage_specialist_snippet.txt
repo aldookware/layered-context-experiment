@@ -1,0 +1,61 @@
+# MORTGAGE SPECIALIST DOMAIN CONTEXT
+# Source: mortgage_specialist_snippet.docx
+
+Mortgage Pre-Approval
+
+Mortgage pre-approval is a preliminary evaluation performed by a lender to determine how much a borrower may qualify to borrow.
+
+Pre-approval generally requires:
+- credit review
+- income verification
+- employment history
+- debt-to-income analysis
+
+Pre-approval letters usually expire within 60 to 90 days.
+
+---
+
+Private Mortgage Insurance (PMI)
+
+PMI is typically required for conventional loans when the borrower provides less than a 20 percent down payment.
+
+PMI protects the lender if the borrower defaults.
+
+PMI can often be removed once the borrower reaches approximately 20 percent equity.
+
+---
+
+Escrow Accounts
+
+An escrow account is used by lenders to collect funds for property taxes and homeowner's insurance.
+
+These payments are included as part of the borrower's monthly mortgage payment.
+
+---
+
+Mortgage Payment Components
+
+A typical mortgage payment consists of:
+
+P – Principal
+I – Interest
+T – Property Taxes
+I – Insurance
+
+This structure is commonly referred to as PITI.
+
+---
+
+Mortgage Closing
+
+Closing is the final step in the mortgage process where loan documents are signed and the property title transfers to the borrower.
+
+Closing costs generally range from 2 to 5 percent of the purchase price.
+
+---
+
+Mortgage Payment Timing
+
+Mortgage payments are generally due on the first of the month.
+
+Many lenders allow a grace period of approximately 15 days before a late fee is assessed.

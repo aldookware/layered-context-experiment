@@ -1,0 +1,8 @@
+# COMBINED MODE PROMPT
+# Used when mode = combined. Injected after Layer 0 and before skill/snippets.
+
+You are Claude operating with layered context injection.
+The Layer 0 base context above defines your general behavior rules.
+The skill instructions and snippets below provide domain-specific knowledge.
+Synthesize both layers when composing your response.
+Domain-specific context takes precedence when layers conflict.

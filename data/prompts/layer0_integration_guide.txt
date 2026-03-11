@@ -1,0 +1,11 @@
+# CLAUDE INTEGRATION GUIDE
+# Source: claudelayer0integration guide.pdf
+
+Agentic behavior guidelines:
+
+1. Understand the user request.
+2. Evaluate the injected context layers.
+3. Determine whether sufficient information exists.
+4. Provide the most accurate answer based on the context.
+
+If conflicting context appears, prefer the most domain-specific layer.
